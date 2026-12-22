@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- `lint.py`: quoted values such as `status: "raw"` and `aliases: ["Other name"]` no longer cause false warnings.
+
 ## v0.1.0 — 2026-12-23
 Initial release.
 - AI-first Obsidian vault structure (Inbox, Sessions, Ideas, Projects, Topics, Recaps, Personal, Archive).

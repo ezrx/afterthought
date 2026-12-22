@@ -14,7 +14,7 @@ aliases, problems = {}, []
 
 def fm(text):
     m = re.match(r"^---\n(.*?)\n---", text, re.S)
-    return dict(re.findall(r"^(\w+):\s*(.*)$", m.group(1), re.M)) if m else None
+    return {k: v.strip().strip("\"'") for k, v in re.findall(r"^(\w+):[ \t]*(.*)$", m.group(1), re.M)} if m else None
 
 for p in notes:
     rel = p.relative_to(root).as_posix()
@@ -31,8 +31,9 @@ for p in notes:
             problems.append(f"unknown idea status '{st}': {rel}")
     if meta:
         for a in re.findall(r"[^,\[\]]+", meta.get("aliases", "")):
-            if a.strip():
-                aliases[a.strip().lower()] = p.stem
+            a = a.strip().strip("\"'")
+            if a:
+                aliases[a.lower()] = p.stem
     if "/" not in rel or rel.startswith(("_System/Templates", "_System/Setup", "_System/Prompts", "_System/AI Log", "99 Archive")):
         continue  # docs, templates and prompts contain placeholder links
     for link in re.findall(r"\[\[([^\]|#]+)", text):
