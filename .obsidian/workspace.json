@@ -1,0 +1,94 @@
+{
+  "main": {
+    "id": "main",
+    "type": "split",
+    "direction": "vertical",
+    "children": [
+      {
+        "id": "main-tabs",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "graph-leaf",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "left": {
+    "id": "left",
+    "type": "split",
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": false,
+    "children": [
+      {
+        "id": "left-tabs",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "files",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "title": "Files"
+            }
+          },
+          {
+            "id": "search",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {},
+              "title": "Search"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "right": {
+    "id": "right",
+    "type": "split",
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": false,
+    "children": [
+      {
+        "id": "right-tabs",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "backlinks",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {},
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "outline",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "active": "graph-leaf",
+  "lastOpenFiles": []
+}

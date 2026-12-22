@@ -1,0 +1,5 @@
+.DS_Store
+.trash/
+.obsidian/workspace-mobile.json
+.obsidian/cache
+__pycache__/

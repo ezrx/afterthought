@@ -1,0 +1,100 @@
+{
+  "collapse-filter": true,
+  "search": "-path:\"_System/Templates\" -path:\"_System/Prompts\" -path:\"_System/Setup\" -path:\"_System/Attachments\" -file:Index -file:\"AI Log\" -path:scripts -path:docs -path:\"99 Archive\" -file:README -file:AGENTS -file:CLAUDE -file:GEMINI -file:LICENSE -file:CONTRIBUTING -file:CHANGELOG -file:HOW-TO-USE -file:CARA-PAKAI -file:\"Vault Map\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"30 Projects/_Simmering\"",
+      "color": {
+        "a": 1,
+        "rgb": 10275941
+      }
+    },
+    {
+      "query": "path:\"30 Projects\" (file:Decisions OR file:\"Open Questions\")",
+      "color": {
+        "a": 1,
+        "rgb": 3046706
+      }
+    },
+    {
+      "query": "path:\"30 Projects\"",
+      "color": {
+        "a": 1,
+        "rgb": 4431943
+      }
+    },
+    {
+      "query": "path:\"20 Ideas\" ([status:validated] OR [status:project])",
+      "color": {
+        "a": 1,
+        "rgb": 16740096
+      }
+    },
+    {
+      "query": "path:\"20 Ideas\" ([status:sleeping] OR [status:dropped])",
+      "color": {
+        "a": 1,
+        "rgb": 11576716
+      }
+    },
+    {
+      "query": "path:\"20 Ideas\"",
+      "color": {
+        "a": 1,
+        "rgb": 15906096
+      }
+    },
+    {
+      "query": "path:\"00 Inbox\"",
+      "color": {
+        "a": 1,
+        "rgb": 10395294
+      }
+    },
+    {
+      "query": "path:\"10 Sessions\"",
+      "color": {
+        "a": 1,
+        "rgb": 4886745
+      }
+    },
+    {
+      "query": "path:\"40 Topics\"",
+      "color": {
+        "a": 1,
+        "rgb": 9329860
+      }
+    },
+    {
+      "query": "path:\"50 Recaps\"",
+      "color": {
+        "a": 1,
+        "rgb": 15234107
+      }
+    },
+    {
+      "query": "path:\"60 Personal\"",
+      "color": {
+        "a": 1,
+        "rgb": 14243722
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": true
+}
