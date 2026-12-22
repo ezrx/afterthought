@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.1 — 2026-12-23
 - `lint.py`: quoted values such as `status: "raw"` and `aliases: ["Other name"]` no longer cause false warnings.
 
 ## v0.1.0 — 2026-12-23
